@@ -32,6 +32,7 @@ Open an new console ensure the ROS_IP and ROS_MASTER_URI
 rosrun rqt_graph rqt_graph
 ```
 Here is an example RQT Graph.
+![](https://github.com/tylerburnham42/MercerSubProject/blob/ReadMe/GitHub%20Resources/rqt_graph_example.png)
 
 ## Individually Launching ROS Nodes
 Use the Rosrun Command:  

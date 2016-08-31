@@ -1,4 +1,3 @@
-# Default Credentials List
 The following sections will give the login information for all the devices used in this project.  
 ## Router
 IP address: 192.168.1.1  
